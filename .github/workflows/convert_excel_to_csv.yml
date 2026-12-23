@@ -1,0 +1,54 @@
+name: Convert Excel to CSV
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**.xlsx'
+      - '**.xls'
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install pandas openpyxl xlrd
+
+      - name: Convert all xlsx/xls to csv (UTF-8-SIG)
+        run: |
+          python -c "
+          import os, pandas as pd
+          for root, dirs, files in os.walk('.'):
+              if '.git' in root:
+                  continue
+              for f in files:
+                  if f.lower().endswith(('.xlsx', '.xls')):
+                      xlsx_path = os.path.join(root, f)
+                      csv_path = os.path.splitext(xlsx_path)[0] + '.csv'
+                      if not os.path.exists(csv_path):
+                          try:
+                              df = pd.read_excel(xlsx_path)
+                              df.to_csv(csv_path, index=False, encoding='utf-8-sig')
+                              print(f'Converted: {xlsx_path} -> {csv_path}')
+                          except Exception as e:
+                              print(f'Skip {xlsx_path}: {e}')
+          "
+
+      - name: Commit and push CSV files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add '*.csv'
+          git diff --cached --quiet || git commit -m "Auto-convert Excel files to CSV"
+          git push
