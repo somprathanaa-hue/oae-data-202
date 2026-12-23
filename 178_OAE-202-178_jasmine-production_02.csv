@@ -1,0 +1,9 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year_th,int,ปี พ.ศ. ของข้อมูล,Thai calendar year of data,2564,ใช้ปี พ.ศ.
+2,crop_year,string,ปีการผลิต/ฤดูกาลการผลิต,Crop year / Production season,2564/65,ปีการผลิต/ฤดูกาลการผลิต
+3,province_name,string,จังหวัด หรือพื้นที่ที่เก็บข้อมูล,Province or area name,ประเทศไทย,"ถ้าเป็นรวมประเทศใช้คำว่า ""ประเทศไทย"""
+4,commod,string,ประเภทพืช,Crop type,ข้าวนาปี,
+5,product_type,string,ประเภท/ชนิดย่อยของพืช,Subtype of crop,ข้าวเจ้าหอมมะลิในพื้นที่,เช่น “ในพื้นที่”/“นอกพื้นที่”
+6,attribute,string,ประเภทตัวชี้วัดของข้อมูล,Attribute of data,เนื้อที่เพาะปลูก,"เช่น เนื้อที่เพาะปลูก, เนื้อที่เก็บเกี่ยว"
+7,values,int,ค่าข้อมูลตัวเลข,Numeric value,24733030,ไม่มีคอมมาในฐานข้อมูล (เก็บเป็นตัวเลข)
+8,unit,string,หน่วยของข้อมูล,Unit of measurement,ไร่,"เช่น ไร่, ตัน"

@@ -1,0 +1,8 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year,Integer,ปีข้อมูล,The year the data was recorded,2565,ปีพุทธศักราชที่ข้อมูลถูกรวบรวม
+2,crop_year,String,ปีเพาะปลูก,The crop year,"""2564/65""",ปีพุทธศักราชของฤดูเพาะปลูก (เช่น 2564/65)
+3,province_code,String,รหัสจังหวัด,Province code,"""10""",รหัสจังหวัดตามมาตรฐาน (เช่น 10 = กรุงเทพมหานคร)
+4,province_name,String,ชื่อจังหวัดหรือระดับประเทศ,Name of the province or country,"""กรุงเทพมหานคร""",ระบุชื่อจังหวัดหรือระดับประเทศ
+5,attribute,String,คุณลักษณะหรือประเภทข้อมูล,Attribute or type of data,"""ประชากรเกษตรในช่วงปีเพาะปลูก""",คุณลักษณะที่เกี่ยวข้อง เช่น ประชากรเกษตร
+6,amount,Integer,ค่าหรือปริมาณ,Value or quantity,673602,ปริมาณของข้อมูล (จำนวนเต็ม)
+7,unit,String,หน่วยของปริมาณ,Unit of measurement,"""คน""",หน่วยวัด เช่น คน

@@ -1,0 +1,8 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year,Integer,ปีข้อมูล,The year the data was recorded,2565,ปีพุทธศักราชที่ข้อมูลถูกรวบรวม
+2,crop_year,String,ปีเพาะปลูก,The crop year,"""2564/65""",ปีพุทธศักราชของฤดูเพาะปลูก (เช่น 2564/65)
+3,province_code,String,รหัสจังหวัด,Province code,"""57""",รหัสจังหวัดตามมาตรฐาน (เช่น 57 = เชียงราย)
+4,province_name,String,ชื่อจังหวัดหรือระดับประเทศ,Name of the province or country,"""เชียงราย""","ระบุชื่อจังหวัด เช่น เชียงราย, พะเยา"
+5,attribute,String,คุณลักษณะหรือประเภทข้อมูล,Attribute or type of data,"""จำนวนครัวเรือนเกษตรกร""",คุณลักษณะที่เกี่ยวข้อง เช่น จำนวนครัวเรือนเกษตรกร
+6,amount,Integer,ค่าหรือปริมาณ,Value or quantity,194304,ปริมาณของข้อมูล (จำนวนเต็ม)
+7,unit,String,หน่วยของปริมาณ,Unit of measurement,"""ครัวเรือน""",หน่วยวัด เช่น ครัวเรือน

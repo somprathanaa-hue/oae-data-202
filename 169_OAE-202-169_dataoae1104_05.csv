@@ -1,0 +1,10 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year,Integer,ปีข้อมูล,The year the data was recorded,2563,ปีพุทธศักราชที่ข้อมูลถูกรวบรวม
+2,year_crop,String,ปีเพาะปลูก,The crop year,"""2563/64""",ปีพุทธศักราชของฤดูเพาะปลูก (เช่น 2563/64)
+3,province_name,String,ชื่อจังหวัดหรือระดับประเทศ,Name of the province or country,"""ประเทศไทย""",ระบุชื่อจังหวัดหรือระดับประเทศ เช่น ประเทศไทย
+4,commod,String,ชื่อพืชผลหลัก,Main commodity,"""ข้าว""",ชื่อพืชผลหลัก เช่น ข้าว
+5,subcommod,String,ชื่อพืชผลย่อย,Sub-commodity,"""ข้าวนาปี""","ระบุประเภทย่อย เช่น ข้าวนาปี, ข้าวนาปรัง"
+6,attribute,String,คุณลักษณะหรือประเภทข้อมูล,Attribute or type of data,"""เนื้อที่เก็บเกี่ยว""","เช่น เนื้อที่เพาะปลูก, ผลผลิต, ผลผลิตต่อไร่"
+7,values,Float,ค่าหรือปริมาณ,Value or quantity,60093788,ปริมาณของข้อมูล (อาจมีทศนิยม)
+8,unit,String,หน่วยของปริมาณ,Unit of measurement,"""ไร่""","เช่น ไร่, ตัน, กก./ไร่"
+9,data_date,Date,วันที่บันทึกข้อมูล,Date the data was recorded,2024-11-01 00:00:00,รูปแบบวันที่ YYYY-MM-DD

@@ -1,0 +1,8 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year_th,int,ปี พ.ศ. ของข้อมูล,Year (Buddhist Era) of the record,2558,ระบุปีในรูปแบบ พ.ศ.
+2,commod,string,ชื่อสินค้าเกษตร,Agricultural commodity name,สับปะรดปัตตาเวีย,ชื่อพืชผลหลัก เช่น สับปะรดปัตตาเวีย ลำไย ลิ้นจี่ มังคุด ทุเรียน
+3,attribute,string,ประเภทของข้อมูล/ตัวชี้วัด,Type of attribute / indicator,ผลผลิต,"เช่น เนื้อที่เพาะปลูก, ราคาที่เกษตรกรขายได้"
+4,value,float,ค่าตัวเลขตาม attribute,Numerical value of the attribute,1825,มีทศนิยมได้
+5,unit,string,หน่วยของข้อมูล,Unit of measurement,พันตัน,"เช่น พันไร่, กก./ไร่, บาท/กก."
+6,note,string,หมายเหตุเพิ่มเติม,Additional notes,P,"P = ข้อมูลเบื้องต้น
+F = ข้อมูลพยากรณ์"

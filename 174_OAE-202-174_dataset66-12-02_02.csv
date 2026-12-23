@@ -1,0 +1,8 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year_th,Integer,ปีที่บันทึกข้อมูล (ตามปี พ.ศ.),Year of data recording (in Thai Buddhist Era),2566,ระบุปีในรูปแบบ พ.ศ.
+2,trade_type,String,"ประเภทการค้า (เช่น นำเข้า, ส่งออก)","Type of trade (e.g., Import, Export)",ส่งออก,"ในข้อมูลนี้ระบุเฉพาะ ""ส่งออก"""
+3,commod_th,String,ชื่อสินค้าในภาษาไทย,Commodity name in Thai,ถั่วเหลือง,ชื่อสินค้าที่ใช้ในประเทศไทย
+4,commod_en,String,ชื่อสินค้าในภาษาอังกฤษ,Commodity name in English,Soya beans,ชื่อสินค้าที่ใช้ในระดับสากล
+5,attribute,String,คุณลักษณะของข้อมูล (เช่น ปริมาณ),"Attribute of the data (e.g., Quantity)",ปริมาณ,"ในข้อมูลนี้ระบุเฉพาะ ""ปริมาณ"""
+6,qty,Integer,ปริมาณของสินค้า,Quantity of the commodity,3284969,จำนวนสินค้าที่นำเข้าในหน่วยที่ระบุ
+7,unit,String,หน่วยของปริมาณ,Unit of quantity,เมตริกตัน,"ในข้อมูลนี้ทุกแถวใช้หน่วย ""เมตริกตัน"""

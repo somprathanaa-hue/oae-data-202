@@ -1,0 +1,9 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year_th,Integer,ปีที่บันทึกข้อมูล (ตามปี พ.ศ.),Year of data recording (in Thai Buddhist Era),2563,ระบุปีในรูปแบบ พ.ศ.
+2,trade_type,String,"ประเภทการค้า (เช่น นำเข้า, ส่งออก)","Type of trade (e.g., Import, Export)",นำเข้า,"ในข้อมูลนี้ระบุเฉพาะ ""นำเข้า"""
+3,hs_code,Integer,รหัสพิกัดศุลกากร (HS Code),Harmonized System Code (HS Code),10039000000,รหัสที่ใช้จำแนกประเภทสินค้าตามระบบพิกัดศุลกากรสากล
+4,hs_des,String,คำอธิบายสินค้าตามรหัสพิกัดศุลกากร,Description of commodity based on HS Code,ข้าวสาลีและเมสลินอื่นๆ,คำอธิบายสินค้าในภาษาไทย
+5,hs_subdes,String,คำอธิบายย่อยของสินค้าตามรหัสพิกัดศุลกากร,Sub-description of commodity based on HS Code,อื่นๆ,รายละเอียดเพิ่มเติมของสินค้า เช่น ประเภทหรือการใช้งาน
+6,attribute,String,คุณลักษณะของข้อมูล (เช่น ปริมาณ),"Attribute of the data (e.g., Quantity)",ปริมาณ,"ในข้อมูลนี้ระบุเฉพาะ ""ปริมาณ"""
+7,value,Integer,ปริมาณหรือมูลค่าสินค้า,Quantity or value of the commodity,1155050961,จำนวนสินค้าที่นำเข้าในหน่วยที่ระบุ
+8,unit,String,หน่วยของปริมาณ,Unit of quantity,กก.,"ในข้อมูลนี้ทุกแถวใช้หน่วย ""กิโลกรัม"" (กก.)"

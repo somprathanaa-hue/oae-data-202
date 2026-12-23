@@ -1,0 +1,7 @@
+﻿no,name,data_type,description_thai,description_en,example,note
+1,year,Integer,ปีที่บันทึกข้อมูล (ตามปี พ.ศ.),Year of data recording (in Thai Buddhist Era),2564,ระบุปีในรูปแบบ พ.ศ.
+2,attribute,String,"คุณลักษณะของข้อมูล (เช่น ปริมาณ, มูลค่า)","Attribute of the data (e.g., Quantity, Value)",ปริมาณ,ระบุประเภทของข้อมูล เช่น ปริมาณหรือมูลค่า
+3,aquaculture,String,ประเภทของการประมง,Type of fishery,จับธรรมชาติ,"ในข้อมูลนี้ระบุเฉพาะ ""จับธรรมชาติ"""
+4,sub_sector,String,หมวดย่อยของการประมง,Sub-sector of fishery,น้ำเค็ม,"ในข้อมูลนี้ระบุเฉพาะ ""น้ำเค็ม"""
+5,amount,Integer,จำนวนหรือมูลค่าของผลผลิต,Amount or value of production,1300,"ขึ้นอยู่กับ attribute (ปริมาณ = พันตัน, มูลค่า = ล้านบาท)"
+6,unit,String,หน่วยของจำนวนหรือมูลค่า,Unit of amount or value,พันตัน,"หน่วยขึ้นอยู่กับ attribute (พันตัน สำหรับปริมาณ, ล้านบาท สำหรับมูลค่า)"
