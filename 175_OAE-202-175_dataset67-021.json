@@ -1,0 +1,194 @@
+[
+  {
+    "year": 2564,
+    "attribute": "ปริมาณ",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำเค็ม",
+    "amount": 1300,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2565,
+    "attribute": "ปริมาณ",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำเค็ม",
+    "amount": 1280,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2566,
+    "attribute": "ปริมาณ",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำเค็ม",
+    "amount": 1352,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2564,
+    "attribute": "มูลค่า",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำเค็ม",
+    "amount": 63570,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2565,
+    "attribute": "มูลค่า",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำเค็ม",
+    "amount": 66266,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2566,
+    "attribute": "มูลค่า",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำเค็ม",
+    "amount": 70537,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2564,
+    "attribute": "ปริมาณ",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำจืด",
+    "amount": 113,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2565,
+    "attribute": "ปริมาณ",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำจืด",
+    "amount": 106,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2566,
+    "attribute": "ปริมาณ",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำจืด",
+    "amount": 115,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2564,
+    "attribute": "มูลค่า",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำจืด",
+    "amount": 7371,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2565,
+    "attribute": "มูลค่า",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำจืด",
+    "amount": 7002,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2566,
+    "attribute": "มูลค่า",
+    "aquaculture": "จับธรรมชาติ",
+    "sub_sector": "น้ำจืด",
+    "amount": 7134,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2564,
+    "attribute": "ปริมาณ",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "น้ำจืด",
+    "amount": 451,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2565,
+    "attribute": "ปริมาณ",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "น้ำจืด",
+    "amount": 467,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2566,
+    "attribute": "ปริมาณ",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "น้ำจืด",
+    "amount": 460,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2564,
+    "attribute": "มูลค่า",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "น้ำจืด",
+    "amount": 26640,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2565,
+    "attribute": "มูลค่า",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "น้ำจืด",
+    "amount": 28517,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2566,
+    "attribute": "มูลค่า",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "น้ำจืด",
+    "amount": 28260,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2564,
+    "attribute": "ปริมาณ",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "เพาะเลี้ยงชายฝั่ง",
+    "amount": 540,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2565,
+    "attribute": "ปริมาณ",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "เพาะเลี้ยงชายฝั่ง",
+    "amount": 534,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2566,
+    "attribute": "ปริมาณ",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "เพาะเลี้ยงชายฝั่ง",
+    "amount": 541,
+    "unit": "พันตัน"
+  },
+  {
+    "year": 2564,
+    "attribute": "มูลค่า",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "เพาะเลี้ยงชายฝั่ง",
+    "amount": 69239,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2565,
+    "attribute": "มูลค่า",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "เพาะเลี้ยงชายฝั่ง",
+    "amount": 74618,
+    "unit": "ล้านบาท"
+  },
+  {
+    "year": 2566,
+    "attribute": "มูลค่า",
+    "aquaculture": "เพาะเลี้ยง",
+    "sub_sector": "เพาะเลี้ยงชายฝั่ง",
+    "amount": 69226,
+    "unit": "ล้านบาท"
+  }
+]
